@@ -12,22 +12,22 @@ HWVerdict Bot — это Telegram-бот, предназначенный для 
 📦 Установка и запуск
   
   Клонируйте репозиторий:
-    git clone https://github.com/Vorobyov322/hwverdict-bot.git
-    cd hwverdict-bot
+    -git clone https://github.com/Vorobyov322/hwverdict-bot.git
+    -cd hwverdict-bot
 
   Создайте виртуальное окружение (рекомендуется):
-    python -m venv venv
-    source venv/bin/activate  # Linux/macOS
-    venv\Scripts\activate     # Windows
+    -python -m venv venv
+    -source venv/bin/activate  # Linux/macOS
+    -venv\Scripts\activate     # Windows
 
   Установите зависимости:
-    pip install -r requirements.txt
+    -pip install -r requirements.txt
 
   Настройте конфигурацию:
-    Создайте файл .env в корне проекта:
-    BOT_TOKEN=ваш_токен_от_BotFather
-    ADMIN_USER_ID=ваш_telegram_id  # для назначения администратора
-    DATABASE_URL=sqlite:///hwverdict.db  # или другая БД
+    -Создайте файл .env в корне проекта:
+    -BOT_TOKEN=ваш_токен_от_BotFather
+    -ADMIN_USER_ID=ваш_telegram_id  # для назначения администратора
+    -DATABASE_URL=sqlite:///hwverdict.db  # или другая БД
 
   Запустите бота:
-    python bot.py
+    -python bot.py
