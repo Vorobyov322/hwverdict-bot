@@ -47,9 +47,10 @@ pip install -r requirements.txt
 ### 4. Configure the bot
 Create a .env file in the project root with the following variables:
 ```bash
-BOT_TOKEN=your_bot_token_from_BotFather
-ADMIN_USER_ID=your_telegram_user_id  # used to grant admin privileges
-DATABASE_URL=sqlite:///hwverdict.db  # or another database URL (e.g., PostgreSQL)
+PRACTICUM_TOKEN = your_token_from_yandexpracticum
+TELEGRAM_TOKEN = your_bot_token_from_BotFather
+TELEGRAM_CHAT_ID = your_telegram_user_id
+
 ```
 
 ### 5. Run the bot
